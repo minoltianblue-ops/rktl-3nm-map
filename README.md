@@ -4,7 +4,7 @@
 
 - **접속 주소**: https://minoltianblue-ops.github.io/rktl-3nm-map/
 - **원본 저장소**: `minoltianblue-ops/uljin-airport-rktl` (private)
-- **배포 기준 커밋**: `9d393ee` (`3nm/dist/RKTL-3NM-AIP.html`)
+- **배포 기준 커밋**: `5dc467a` (`3nm/dist/RKTL-3NM-AIP.html`)
 - **주의**: 시각화 전용이며, 운항·항법·기상 판단용으로 사용할 수 없습니다.
 
 ## 업데이트 방법
