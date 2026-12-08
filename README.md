@@ -10,10 +10,10 @@
 ## 업데이트 방법
 
 ```sh
-cd /Users/jaehunjung/Projects/uljin-airport-rktl/3nm
+cd <uljin-airport-rktl>/3nm
 npm run build -- aip
-cp dist/RKTL-3NM-AIP.html /Users/jaehunjung/Projects/rktl-3nm-map/index.html
-cd /Users/jaehunjung/Projects/rktl-3nm-map
+cp dist/RKTL-3NM-AIP.html <rktl-3nm-map>/index.html
+cd <rktl-3nm-map>
 git add index.html README.md
 git commit -m "chore: update RKTL 3NM AIP map"
 git push origin main
